@@ -8,7 +8,7 @@ Let $\gamma_1,\ldots,\gamma_{2n}$ act on n modes with Hilbert dimension $D=2^n$.
 
 where the product is in increasing order. These Hermitian unitaries have outcomes ±1.
 
-Before learning S, a device encodes **one** unknown state into q qubits and an unrestricted classical record. Its later binary measurement may depend on both S and that record. Define V to be the largest common visibility such that, for every S and every input density matrix $\rho$, the returned sign has mean $V\,\mathrm{Tr}(\rho G_S)$. This includes arbitrary inputs on the mode Hilbert space and arbitrary channels. For parity-superselected inputs the same optimum applies since a preliminary parity dephasing preserves the desired statistics for all states.
+Before learning S, a device encodes **one** unknown state into q qubits and an unrestricted classical record. Its later binary measurement may depend on both S and that record. Define V to be the largest common visibility such that, for every S and every input density matrix $\rho$, the returned sign has mean $V \mathrm{Tr}(\rho G_S)$. This includes arbitrary inputs on the mode Hilbert space and arbitrary channels. For parity-superselected inputs the same optimum applies since a preliminary parity dephasing preserves the desired statistics for all states.
 
 ## The cost of waiting
 
