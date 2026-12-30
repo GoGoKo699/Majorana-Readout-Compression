@@ -1,0 +1,14 @@
+# Saving qubits before a Majorana measurement
+
+How much of a fermionic state must stay coherent until a many-body observable is named?
+
+For an even degree k between two and n on n modes, retaining a fixed nonzero fraction of every observable’s contrast lets the device save order n/k qubits. Measuring total parity saves one qubit exactly. Further savings impose an exponential loss with exponent of order k times the extra discarded fraction when at least half the modes are kept. The receiver has one input state and free classical storage. The proof covers collective instruments. The fixed-degree result does not optimize the sample cost of many-copy tomography.
+
+- Story and worked regime — README.md
+- Precise theorem and assumptions — science/model.md
+- Construction, converse and mathematical dependencies — science/result.md
+- Literature and limits of comparison — references/README.md and references/sources.json
+- Study route — learning/BRIDGE.md and learning/MILESTONES.md
+- Reproduction — verification/README.md and verify.py
+
+The checks compare signed intersection sums with direct subset enumeration and test both parity endpoints.
