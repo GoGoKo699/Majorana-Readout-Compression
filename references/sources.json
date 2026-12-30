@@ -1,0 +1,51 @@
+[
+  {
+    "id": "CarlenLieb1992",
+    "author": "Eric Carlen and Elliott Lieb",
+    "title": "Optimal Hypercontractivity for Fermi Fields and Related Non-Commutative Integration",
+    "url": "https://arxiv.org/abs/hep-th/9209053",
+    "role": "Theorem 4 is the main imported inequality. Its semigroup multiplier is one half per Majorana for the normalized 5/4 to 2 estimate. The proof here also applies it after multiplication by parity."
+  },
+  {
+    "id": "McNulty2024",
+    "author": "Daniel McNulty, Susane Calegari and Michał Oszmaniec",
+    "title": "Optimal Fermionic Joint Measurements for Estimating Non-Commuting Majorana Observables",
+    "url": "https://arxiv.org/abs/2402.19349",
+    "role": "Their simultaneous unsharp measurements yield a classical record for later processing. We study retention of an extensive quantum register alongside that record and allow the requested even degree to grow up to n."
+  },
+  {
+    "id": "TaoShen2026",
+    "author": "Ye Tao and Hong Shen",
+    "title": "Quantum Memory Fano: Many-Observable Lower Bounds for Quantum Property Estimation with Persistent Memory",
+    "url": "https://arxiv.org/abs/2612.21355",
+    "role": "The preprint addresses estimation of many expectations with persistent memory, including quadratic Majorana examples. Here one specimen must reproduce whichever noisy binary measurement is requested after encoding."
+  },
+  {
+    "id": "Watrous2018",
+    "title": "The Theory of Quantum Information",
+    "author": "John Watrous",
+    "year": 2018,
+    "chapter": 3,
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf"
+  },
+  {
+    "title": "Pauli-Learning-Memory-Thresholds",
+    "url": "https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds",
+    "role": "uses weighted norm bounds for delayed channel learning. A Pauli weight condition differs from fixed Majorana degree. Conditioning on a broad weight set would lose the exact parity endpoint here."
+  },
+  {
+    "title": "Quantum-Interface-Cost",
+    "url": "https://github.com/GoGoKo699/Quantum-Interface-Cost",
+    "role": "shares the single-register instrument setting with free classical outcomes. Its questions are single-site X and Z measurements."
+  },
+  {
+    "title": "Fermionic-Correlation-Readout",
+    "url": "https://github.com/GoGoKo699/Fermionic-Correlation-Readout",
+    "role": "studies Gaussian circuits and copies for specified correlations. The encoder here can be any instrument."
+  },
+  {
+    "title": "Quantum-Bath-Memory-Gap",
+    "url": "https://github.com/GoGoKo699/Quantum-Bath-Memory-Gap",
+    "role": "uses delayed parity answers in incompatible bases and a trace-norm sandwich. We apply that inequality to the positive square root of each instrument effect and bound its exact-degree average."
+  }
+]
