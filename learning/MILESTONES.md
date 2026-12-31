@@ -73,3 +73,7 @@ Follow [the proof](../science/result.md) in the order below. Use [the finite che
 **M30 · How far does the conclusion reach?** Relate the parity exception, the proven memory interval and the distinct problem of estimating many observables.
 
 [Return to the question](../README.md)
+
+## Applying the final milestone to [saving modes or measuring across a cut](../science/crossing-visibility.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) (Cambridge, 2018) for the operational meaning of trace distance and fidelity. Separate the support of a conditional Gaussian effect into fixed occupations and mixed modes. Bound the latter by the retained dimension. Compare your calculation with the [finite check](../verification/check_crossing_visibility.py).

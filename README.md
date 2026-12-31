@@ -8,6 +8,10 @@ At degree near √n a device can discard order √n qubits and still provide a s
 
 The receiver has one input state and free classical storage. The proof covers collective instruments. The fixed-degree result does not optimize the sample cost of many-copy tomography.
 
+## [Saving modes or measuring across a cut](science/crossing-visibility.md)
+
+With g early crossing gates and q modes retained per lab, the best uniform visibility for a later crossing question has order min{1, (√g + q)/n}. The [joint analysis](science/crossing-visibility.md) connects this model with [Fermionic-Correlation-Readout](https://github.com/GoGoKo699/Fermionic-Correlation-Readout).
+
 ## Read and check
 
 Start with [the physical model and theorem](science/model.md) or go directly to [the proof](science/result.md). The [source comparison](references/README.md) identifies the inherited tools. For a guided route, use [the learning bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md).
